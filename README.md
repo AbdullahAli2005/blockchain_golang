@@ -76,4 +76,4 @@ Invoke-RestMethod http://localhost:3000/ | ConvertTo-Json -Depth 5
 
 ## License
 
-[MIT](LICENSE)
+[MIT-License](LICENSE)
